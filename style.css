@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+    background-color: #242333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.movie-container {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.movie-container select, .movie-container input {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+}
+
+/* Легенда */
+.showcase {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #777;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.showcase li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Налаштування перспективи для екрану */
+.container {
+    perspective: 1000px;
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.screen {
+    background-color: #fff;
+    height: 70px;
+    width: 100%;
+    margin: 15px 0;
+    transform: rotateX(-45deg);
+    box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+}
+
+.seating-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.row { display: flex; gap: 10px; }
+
+/* Дизайн місця */
+.seat {
+    background-color: #444451;
+    height: 25px;
+    width: 30px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.seat:hover:not(.occupied) {
+    transform: scale(1.2);
+}
+
+/* Кольори статусів */
+.seat.selected { background-color: #6feaf6; }
+.seat.occupied { background-color: #e74c3c; cursor: not-allowed; }
+
+/* Кошик */
+.checkout {
+    text-align: center;
+    background: #1f1e2b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.checkout span {
+    color: #6feaf6;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#cart-items {
+    margin-top: 15px;
+    color: #aaa;
+}

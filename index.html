@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Інтерактивний Кінотеатр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="movie-container">
+        <label>Оберіть фільм:</label>
+        <select id="movie">
+            <option value="120">Дюна: Частина друга (120 грн)</option>
+            <option value="150">Дедпул і Росомаха (150 грн)</option>
+            <option value="100">Думками навиворіт 2 (100 грн)</option>
+        </select>
+
+        <label>Оберіть дату:</label>
+        <input type="date" id="movie-date"> 
+    </div>
+
+    <ul class="showcase">
+        <li><div class="seat"></div><small>Вільно</small></li>
+        <li><div class="seat selected"></div><small>Обрано</small></li>
+        <li><div class="seat occupied"></div><small>Зайнято</small></li>
+    </ul>
+
+    <div class="container">
+        <div class="screen"></div> <div class="seating-area" id="seating-area">
+            </div>
+    </div>
+
+    <div class="checkout">
+        <p>Ви обрали <span id="count">0</span> місць на загальну суму <span id="total">0</span> грн.</p>
+        <div id="cart-items"></div> </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
